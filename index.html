@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloco de Notas Avançado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="nota-permanente">
+            <h2>Bloco de Notas Permanente</h2>
+            <p class="legenda">Salvo automaticamente, mesmo se você fechar o navegador.</p>
+            <textarea id="bloco-permanente" placeholder="Digite aqui..."></textarea>
+            <div class="opcoes">
+                <button id="limpar-permanente">Limpar Bloco</button>
+                <button id="baixar-notas">Baixar Notas</button>
+                <span id="contador-caracteres">0 caracteres</span>
+            </div>
+        </section>
+
+        <section class="nota-temporaria">
+            <h2>Bloco de Notas Temporário</h2>
+            <p class="legenda">O conteúdo é apagado quando a página é atualizada ou fechada.</p>
+            <textarea id="bloco-temporario" placeholder="Digite aqui..."></textarea>
+            <div class="opcoes">
+                <button id="limpar-temporario">Limpar Bloco</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
